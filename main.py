@@ -170,4 +170,3 @@ if __name__ == "__main__":
     janela = tk.Tk()
     app = JogoDosOito(janela)
     janela.mainloop()
-import t
