@@ -66,3 +66,4 @@ enquanto a Busca em Largura, apesar de mais lenta, garante sempre a solução ó
 
 ## Link para o vídeo de explicação
 
+https://www.youtube.com/watch?v=WnR9UURQm-E
